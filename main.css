@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style-type: none;
+  box-sizing: border-box;
+}
+.bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./images/image\ 5\ \(4\).png");
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.btn {
+  width: 255px;
+  padding: 30 px 0;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 900;
+}
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+}
+.PC {
+  background-color: #f1a900;
+  color: #000;
+  transition: 1s ease-in-out;
+  border: none;
+}
+nav{
+  background: #000;
+}
+.console {
+  background-color: #000;
+  color: #fff;
+  transition: 1s ease-in-out;
+  border: none;
+  font-size: 41px;
+}
+.PC:hover {
+  background-color: #000;
+  color: #f1a900;
+}
+.PC:active {
+  background-color: darkgreen;
+  color: #fff;
+}
+.console:hover {
+  background-color: #fff;
+  color: #000;
+}
+.btn:active {
+  background-color: #f1a900;
+  color: green;
+}
+.box {
+  width: 955px;
+  padding-top: 31px 0;
+  margin-top: 40px;
+  font-size: 64px;
+  background-color: #f1a90054;
+  border: none;
+  color: #fff;
+}
+.container {
+  max-width: 90%;
+  margin: 0 auto;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.href__wrapper{
+  display: flex;
+  align-items: center;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.select {
+  color: #fff;
+  font-family: "Inter";
+  font-weight: 30xp;
+  line-height: 24px;
+  border: none;
+  background-color: transparent;
+}
+.header__btn {
+  background-color: #f1a900;
+  width: 192px;
+  font-family: "Inter";
+  padding: 26px 0;
+  border: none;
+  color: #000;
+  font-family: "Inter";
+  font-weight: 700;
+  font-style: none;
+  font-size: 20px;
+  transition: 1s ease-in-out;
+}
+.header__list {
+  display: flex;
+  background-color: #222222;
+  justify-content: space-evenly;
+  padding: 25px 0;
+  list-style: none;
+}
+.header__link {
+  color: #fff;
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  text-decoration: none;
+}
+.futer{
+  background-color: #000;
+}
+.footer{
+  background-color: #000;
+  display: flex;
+  justify-content: space-between;
+}
+.header__link:hover{
+  color: blue;
+}
+.header__btn:hover{
+  background-color: #000;
+  color: yellow;
+}
+.header__item{
+  transition: 0.5s ease-in-out;
+}
